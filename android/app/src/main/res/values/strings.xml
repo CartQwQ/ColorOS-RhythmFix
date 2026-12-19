@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ColorOS 四指修复</string>
+    <string name="author_name">CarKuno</string>
+    <string name="author_github">CartQwQ</string>
+    <string name="repo_url">https://github.com/CartQwQ/ColorOS-RhythmFix</string>
+</resources>

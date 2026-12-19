@@ -1,0 +1,21 @@
+# Android / Gradle build outputs
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.iml
+
+# Keystores & secrets
+*.jks
+*.keystore
+*.p12
+
+# Built binaries (distributed via GitHub Releases)
+*.apk
+*.aab
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/

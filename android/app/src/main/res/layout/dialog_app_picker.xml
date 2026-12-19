@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingLeft="18dp"
+    android:paddingRight="18dp"
+    android:paddingTop="12dp"
+    android:paddingBottom="4dp">
+
+    <EditText
+        android:id="@+id/et_pick_search"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:background="@drawable/bg_search"
+        android:hint="搜索应用名或包名…"
+        android:imeOptions="actionSearch"
+        android:inputType="text"
+        android:maxLines="1"
+        android:paddingLeft="14dp"
+        android:paddingRight="14dp"
+        android:singleLine="true"
+        android:textColor="@color/text_primary"
+        android:textColorHint="@color/text_tertiary"
+        android:textSize="13.5sp" />
+
+    <TextView
+        android:id="@+id/tv_pick_hint"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="6dp"
+        android:text="正在读取已安装应用…"
+        android:textColor="@color/text_secondary"
+        android:textSize="11.5sp" />
+
+    <ListView
+        android:id="@+id/list_pick_apps"
+        android:layout_width="match_parent"
+        android:layout_height="360dp"
+        android:divider="@color/divider"
+        android:dividerHeight="0.6dp"
+        android:scrollbars="none" />
+</LinearLayout>
